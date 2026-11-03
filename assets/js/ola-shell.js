@@ -23,5 +23,4 @@
 
 	standardHeader.appendChild(standardNavigation);
 	header.replaceWith(standardHeader);
-	navigation.remove();
 }());

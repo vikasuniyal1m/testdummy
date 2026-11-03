@@ -3,7 +3,7 @@
  * Code: 123456
  */
 (function () {
-	var CODE = "123456";
+	var CODE = "846800";
 
 	document.addEventListener("DOMContentLoaded", function () {
 		var input = document.getElementById("authenticationCode");
