@@ -95,7 +95,7 @@ window.appData = {
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
-        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Sushilaben.pdf" },
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "SUSHINABEN.pdf" },
         { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
