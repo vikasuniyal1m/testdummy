@@ -169,6 +169,116 @@ window.appData = {
         "status": "No further action required",
         "description": "No further action is required from the applicant at this time."
       }
+    },
+    {
+      "id": "granted-482-mohini",
+      "applicantName": "MOHINI RAVIKUMAR",
+      "applicantStatus": "Finalised",
+      "applicationStatus": "Finalised",
+      "dateOfBirth": "21 June 1996",
+      "applicationType": "Skills in Demand (subclass 482)",
+      "status": "Granted",
+      "referenceNumber": "8272248215268",
+      "applicationId": "3246296238",
+      "transactionReference": "KFN9YNGGPA",
+      "dateOfGrant": "13 December 2026",
+      "mustNotArriveAfter": "13 December 2029",
+      "lengthOfStay": "13 December 2029",
+      "travel": "Multiple entries",
+      "passportNumber": "U4010079",
+      "passportCountryCode": "IND",
+      "passportCountry": "INDIA",
+      "stream": "Core Skill",
+      "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
+      "dateOfQuotaGrant": "13 December 2026",
+      "dateOfRegistration": "26 March 1993",
+      "nominatedOccupation": "Supervisor - 621511",
+      "postcodeOfProposedEmployment": "6000",
+      "nomineeTotalRemuneration": "$43,680",
+      "conditions": [
+        "8501 - Maintain health insurance",
+        "8607 - Approved work only"
+      ],
+      "homeApplicants": [
+        { "name": "MOHINI RAVIKUMAR (21 June 1996)", "status": "Granted" }
+      ],
+      "importantInformation": "This application has been finalised. Please refer to messages.",
+      "demoHistory": [
+        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-mohini" },
+        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+      ],
+      "demoMessages": [
+        { "date": "13 December 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 December 2026." }
+      ],
+      "demoCorrespondence": [
+        { "title": "IMMI Grant Notification", "date": "13 December 2026", "url": "Mohini.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+      ],
+      "demoUpdates": [],
+      "demoAttachmentsInfo": {
+        "summaryText": "3 attachments received of 60 maximum.",
+        "categories": [
+          "Travel Document (Received: 1)",
+          "National Identity Document (other than Passport) (Received: 1)",
+          "Evidence of the applicant's previous travel (Received: 1)"
+        ]
+      },
+      "demoBiometrics": {
+        "status": "No further action required",
+        "description": "No further action is required from the applicant at this time."
+      }
+    },
+    {
+      "id": "granted-482-ravikumar",
+      "applicantName": "RAVIKUMAR MAHENDRABHAI",
+      "applicantStatus": "Finalised",
+      "applicationStatus": "Finalised",
+      "dateOfBirth": "20 June 1993",
+      "applicationType": "Temporary Skill Shortage (subclass 482)",
+      "status": "Granted",
+      "referenceNumber": "635834228465",
+      "applicationId": "3246296238",
+      "transactionReference": "ISDF9HKJS",
+      "dateOfGrant": "13 July 2026",
+      "mustNotArriveAfter": "13 December 2029",
+      "lengthOfStay": "13 December 2029",
+      "travel": "Multiple entries",
+      "passportNumber": "U4010450",
+      "passportCountryCode": "IND",
+      "passportCountry": "INDIA",
+      "stream": "Subsequent Entrant",
+      "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
+      "conditions": [
+        "8501 - Maintain health insurance"
+      ],
+      "homeApplicants": [
+        { "name": "RAVIKUMAR MAHENDRABHAI (20 June 1993)", "status": "Granted" }
+      ],
+      "importantInformation": "This application has been finalised. Please refer to messages.",
+      "demoHistory": [
+        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-ravikumar" },
+        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+      ],
+      "demoMessages": [
+        { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
+      ],
+      "demoCorrespondence": [
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Ravikumar.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+      ],
+      "demoUpdates": [],
+      "demoAttachmentsInfo": {
+        "summaryText": "3 attachments received of 60 maximum.",
+        "categories": [
+          "Travel Document (Received: 1)",
+          "National Identity Document (other than Passport) (Received: 1)",
+          "Evidence of the applicant's previous travel (Received: 1)"
+        ]
+      },
+      "demoBiometrics": {
+        "status": "No further action required",
+        "description": "No further action is required from the applicant at this time."
+      }
     }
   ]
 };
