@@ -53,6 +53,58 @@ window.appData = {
         "status": "No further action required",
         "description": "No further action is required from the applicant at this time."
       }
+    },
+    {
+      "id": "granted-600",
+      "applicantName": "DEMO",
+      "applicantStatus": "Finalised",
+      "applicationStatus": "Finalised",
+      "dateOfBirth": "03 August 1999",
+      "applicationType": "Visitor (subclass 600)",
+      "status": "Granted",
+      "referenceNumber": "1069558350291",
+      "applicationId": "365717522",
+      "transactionReference": "EGPBMEGJQP",
+      "dateOfGrant": "28 September 2026",
+      "mustNotArriveAfter": "28 September 2029",
+      "lengthOfStay": "3 month(s) from the date of each arrival",
+      "travel": "Multiple entries",
+      "passportNumber": "V1088815",
+      "passportCountryCode": "IND",
+      "passportCountry": "INDIA",
+      "stream": "Tourist",
+      "conditions": [
+        "8101 - No work",
+        "8201 - Maximum three months study"
+      ],
+      "homeApplicants": [
+        { "name": "Rahul (03 August 1999)", "status": "Granted" }
+      ],
+      "importantInformation": "This application has been finalised. Please refer to messages.",
+      "demoHistory": [
+        { "type": "Application submitted", "date": "15 September 2026", "action": "View application", "url": "application-details.html?id=granted-600" },
+        { "type": "Application fee paid", "date": "15 September 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+      ],
+      "demoMessages": [
+        { "date": "28 September 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Visitor (subclass 600) visa on 28 September 2026." }
+      ],
+      "demoCorrespondence": [
+        { "title": "IMMI Grant Notification", "date": "28 September 2026", "url": "1791961987_rahul.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "15 September 2026", "url": "applications.html" }
+      ],
+      "demoUpdates": [],
+      "demoAttachmentsInfo": {
+        "summaryText": "3 attachments received of 60 maximum.",
+        "categories": [
+          "Travel Document (Received: 1)",
+          "National Identity Document (other than Passport) (Received: 1)",
+          "Evidence of the applicant's previous travel (Received: 1)"
+        ]
+      },
+      "demoBiometrics": {
+        "status": "No further action required",
+        "description": "No further action is required from the applicant at this time."
+      }
     }
   ]
 };
