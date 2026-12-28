@@ -59,6 +59,58 @@ window.appData = {
         "status": "No further action required",
         "description": "No further action is required from the applicant at this time."
       }
+    },
+    {
+      "id": "granted-482-sushilaben",
+      "applicantName": "SUSHILABEN",
+      "applicantStatus": "Finalised",
+      "applicationStatus": "Finalised",
+      "dateOfBirth": "14 September 1981",
+      "applicationType": "Temporary Skill Shortage (subclass 482)",
+      "status": "Granted",
+      "referenceNumber": "1859637816277",
+      "applicationId": "1210669223",
+      "transactionReference": "YIRTAFNQA",
+      "dateOfGrant": "13 July 2026",
+      "mustNotArriveAfter": "13 December 2029",
+      "lengthOfStay": "13 December 2029",
+      "travel": "Multiple entries",
+      "passportNumber": "AG847443",
+      "passportCountryCode": "IND",
+      "passportCountry": "INDIA",
+      "stream": "Subsequent Entrant",
+      "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
+      "conditions": [
+        "8501 - Maintain health insurance"
+      ],
+      "homeApplicants": [
+        { "name": "SUSHILABEN (14 September 1981)", "status": "Granted" }
+      ],
+      "importantInformation": "This application has been finalised. Please refer to messages.",
+      "demoHistory": [
+        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-sushilaben" },
+        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+      ],
+      "demoMessages": [
+        { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
+      ],
+      "demoCorrespondence": [
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Sushilaben.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+      ],
+      "demoUpdates": [],
+      "demoAttachmentsInfo": {
+        "summaryText": "3 attachments received of 60 maximum.",
+        "categories": [
+          "Travel Document (Received: 1)",
+          "National Identity Document (other than Passport) (Received: 1)",
+          "Evidence of the applicant's previous travel (Received: 1)"
+        ]
+      },
+      "demoBiometrics": {
+        "status": "No further action required",
+        "description": "No further action is required from the applicant at this time."
+      }
     }
   ]
-}
+};
