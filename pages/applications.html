@@ -151,6 +151,9 @@
 									<optgroup label="Visitor">
 										<option value="600">Visitor visa (600)</option>
 									</optgroup>
+									<optgroup label="Work">
+										<option value="482">Temporary Skill Shortage (482)</option>
+									  </optgroup>
 								</select>
 							</div>
 							<div class="ola-field">
@@ -224,8 +227,10 @@
 							</div>
 						</div>
 
+						<div id="applicationCards"></div>
+
 						<!-- Main Application Result Card Block -->
-						<div class="wc-app-card" style="border-top: 2px solid #e07010; border-bottom: 1px solid #ccc; background-color: #f9f9f9; padding: 15px; margin-bottom: 15px;">
+						<div id="applicationCardTemplate" class="wc-app-card" hidden style="border-top: 2px solid #e07010; border-bottom: 1px solid #ccc; background-color: #f9f9f9; padding: 15px; margin-bottom: 15px;">
 							<!-- Header Info -->
 							<div class="wc-app-card-header" style="margin-bottom: 15px;">
 								<div class="wc-app-title" style="font-size: 16px; color: #004488; font-weight: bold;">
@@ -268,7 +273,7 @@
 							<div class="wc-app-card-footer" style="display: flex; justify-content: space-between; align-items: center; padding-top: 5px;">
 								<div>
 									<!-- Updated Dynamic View Details Link -->
-									<a id="viewDetailsBtn" href="application-details.html?id=granted-600" class="wc-button" style="background-color: #0072ce; color: #ffffff; border: none; padding: 6px 14px; border-radius: 12px; font-size: 12px; text-decoration: none; display: inline-block; cursor: pointer;">
+									<a class="viewDetailsBtn wc-button" href="application-details.html" style="background-color: #0072ce; color: #ffffff; border: none; padding: 6px 14px; border-radius: 12px; font-size: 12px; text-decoration: none; display: inline-block; cursor: pointer;">
 										<i class="fa fa-folder-open" aria-hidden="true" style="margin-right: 4px;"></i> View details
 									</a>
 								</div>
@@ -329,25 +334,38 @@ document.addEventListener("DOMContentLoaded", function() {
     if (fallbackEl) fallbackEl.style.display = 'none';
     if (dynamicPanelEl) dynamicPanelEl.style.display = 'block';
 
-    const appData = window.appData.applications[0];
-    
-    if (appData.demoHistory && appData.demoHistory.length > 0) {
-        appData.dateSubmitted = appData.demoHistory[0].date;
-    }
+    const applications = window.appData.applications;
+    const cardsHost = document.getElementById('applicationCards');
+    const cardTemplate = document.getElementById('applicationCardTemplate');
+    const resultLabel = `1 - ${applications.length} of ${applications.length} results`;
 
-    // Bind data to elements
-    document.querySelectorAll('.wc-data-bind').forEach(el => {
-        const key = el.getAttribute('data-key');
-        if (appData[key] !== undefined) {
-            el.textContent = appData[key];
-        }
+    document.querySelectorAll('.wc-results-count').forEach(el => {
+        el.textContent = resultLabel;
     });
 
-    // Set View Details Link dynamically based on app ID
-    const viewBtn = document.getElementById('viewDetailsBtn');
-    if (viewBtn && appData.id) {
-        viewBtn.href = `application-details.html?id=${appData.id}`;
-    }
+    applications.forEach(appData => {
+        if (appData.demoHistory && appData.demoHistory.length > 0) {
+            appData.dateSubmitted = appData.demoHistory[0].date;
+        }
+
+        const card = cardTemplate.cloneNode(true);
+        card.removeAttribute('id');
+        card.hidden = false;
+
+        card.querySelectorAll('.wc-data-bind').forEach(el => {
+            const key = el.getAttribute('data-key');
+            if (appData[key] !== undefined) {
+                el.textContent = appData[key];
+            }
+        });
+
+        const viewBtn = card.querySelector('.viewDetailsBtn');
+        if (viewBtn && appData.id) {
+            viewBtn.href = `application-details.html?id=${appData.id}`;
+        }
+
+        cardsHost.appendChild(card);
+    });
 });
 </script>
 </body>
