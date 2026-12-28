@@ -9,6 +9,7 @@
 <link type="text/css" rel="stylesheet" href="../assets/css/ola-wc.css?v=responsive-5" media="screen">
 <script src="../assets/js/ola-shell.js?v=shared-header-5" defer></script>
 <script src="../assets/js/loading-indicator.js?v=loading-2" defer></script>
+<script src="../assets/js/app-data.js"></script>
 </head>
 <body data-wc-domready="true" data-ola-page="applications">
 <noscript><p>You must have JavaScript enabled to use this application.</p></noscript>
@@ -42,6 +43,7 @@
 					<option value="" selected>selected</option>
 					
 					<option value="Visa or citizenship application">Visa or citizenship application</option>
+					<option value="Skills in Demand (subclass 482)">Skills in Demand (subclass 482)</option>
 				</select>
 			</div>
 			<div class="import-field">
@@ -88,41 +90,33 @@
 </form>
 
 <script>
-  async function handleImportSubmit() {
-    const refNo = document.getElementById('i_refno_input').value.trim();
+  function handleImportSubmit() {
+    const transactionRef = document.getElementById('i_refno_input').value.trim();
     const passport = document.getElementById('i_ppno_input').value.trim();
     const feedback = document.getElementById('demo-form-feedback');
 
-    if (!refNo || !passport) {
+    if (!transactionRef || !passport) {
       feedback.innerText = "Please enter Reference number and Travel document number.";
       feedback.hidden = false;
       return;
     }
 
-    try {
-      // Direct JSON file se data fetch karenge bina kisi hardcode ke
-      const response = await fetch('../assets/data/demo-applications.json');
-      if (!response.ok) throw new Error('Failed to load JSON');
-      const data = await response.json();
+    const data = window.appData;
+    if (!data || !data.applications) {
+      feedback.innerText = "Error reading application data.";
+      feedback.hidden = false;
+      return;
+    }
 
-      let matchedApp = null;
-      if (data && data.applications) {
-        // User ke enter kiye hue reference number ya passport se exact JSON object match karenge
-        matchedApp = data.applications.find(app => 
-          (app.referenceNumber && app.referenceNumber.toLowerCase() === refNo.toLowerCase()) || 
-          (app.passportNumber && app.passportNumber.toLowerCase() === passport.toLowerCase())
-        );
-      }
+    const matchedApp = data.applications.find(app =>
+      (app.transactionReference && app.transactionReference.toLowerCase() === transactionRef.toLowerCase()) &&
+      (app.passportNumber && app.passportNumber.toLowerCase() === passport.toLowerCase())
+    );
 
-      if (matchedApp) {
-        // Agar JSON me mil gaya, toh usi ki ID utha ke redirect kar do
-        window.location.href = `application-details.html?id=${matchedApp.id}`;
-      } else {
-        feedback.innerText = "No matching application found for this Reference / Passport number.";
-        feedback.hidden = false;
-      }
-    } catch (err) {
-      feedback.innerText = "Error reading JSON data file.";
+    if (matchedApp) {
+      window.location.href = `application-details.html?id=${matchedApp.id}`;
+    } else {
+      feedback.innerText = "No matching application found for this Reference / Passport number.";
       feedback.hidden = false;
     }
   }
