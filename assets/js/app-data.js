@@ -1,10 +1,10 @@
 window.appData = {
   "notice": "OFFICIAL VISA GRANT & APPLICATION RECORDS",
-  "profile": { "displayName": "Rahul" },
+  "profile": { "displayName": "SAHIL" },
   "applications": [
     {
       "id": "granted-600",
-      "applicantName": "Rahul",
+      "applicantName": "SAHIL",
       "applicantStatus": "Finalised",
       "applicationStatus": "Finalised",
       "dateOfBirth": "03 August 1999",
