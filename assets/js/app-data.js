@@ -335,8 +335,8 @@ window.appData = {
       }
     },
     {
-      "id": "granted-482-vashwa",
-      "applicantName": "VASHWA GIRISHKUMAR",
+      "id": "granted-482-vishwa",
+      "applicantName": "VISHWA GIRISHKUMAR",
       "applicantStatus": "Finalised",
       "applicationStatus": "Finalised",
       "dateOfBirth": "22 May 2012",
@@ -371,7 +371,7 @@ window.appData = {
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
-        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "VASHWA GIRISHKUMAR.pdf" },
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "VISHWA GIRISHKUMAR.pdf" },
         { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
