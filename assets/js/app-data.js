@@ -13,7 +13,7 @@ window.appData = {
       "referenceNumber": "5855896391501",
       "applicationId": "1210669223",
       "transactionReference": "EGP6VRWUOT",
-      "dateOfGrant": "13 December 2026",
+      "dateOfGrant": "13 July 2026",
       "mustNotArriveAfter": "13 December 2029",
       "lengthOfStay": "13 December 2029",
       "travel": "Multiple entries",
@@ -22,7 +22,7 @@ window.appData = {
       "passportCountry": "INDIA",
       "stream": "Core Skill",
       "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
-      "dateOfQuotaGrant": "13 July 2026",
+      "dateOfQuotaGrant": "25 May 2026",
       "dateOfRegistration": "26 March 1993",
       "nominatedOccupation": "Supervisor - 621511",
       "postcodeOfProposedEmployment": "6000",
@@ -36,14 +36,14 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
-        { "date": "13 December 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 December 2026." }
+        { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
-        { "title": "IMMI Grant Notification", "date": "13 December 2026", "url": "Girish.pdf" },
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Girish.pdf" },
         { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
@@ -88,15 +88,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-sushilaben" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-sushilaben" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Sushilaben.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -123,7 +123,7 @@ window.appData = {
       "referenceNumber": "4922582542655",
       "applicationId": "5952287287",
       "transactionReference": "ELKS5DFJAI",
-      "dateOfGrant": "13 December 2026",
+      "dateOfGrant": "13 July 2026",
       "mustNotArriveAfter": "13 December 2029",
       "lengthOfStay": "13 December 2029",
       "travel": "Multiple entries",
@@ -132,7 +132,7 @@ window.appData = {
       "passportCountry": "INDIA",
       "stream": "Core Skill",
       "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
-      "dateOfQuotaGrant": "13 December 2026",
+      "dateOfQuotaGrant": "25 May 2026",
       "dateOfRegistration": "26 March 1993",
       "nominatedOccupation": "Cashier - 631112",
       "postcodeOfProposedEmployment": "6000",
@@ -146,15 +146,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-trupti" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-trupti" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
-        { "date": "13 December 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 December 2026." }
+        { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
-        { "title": "IMMI Grant Notification", "date": "13 December 2026", "url": "Trupti.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "Trupti.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -181,7 +181,7 @@ window.appData = {
       "referenceNumber": "8272248215268",
       "applicationId": "3246296238",
       "transactionReference": "KFN9YNGGPA",
-      "dateOfGrant": "13 December 2026",
+      "dateOfGrant": "13 July 2026",
       "mustNotArriveAfter": "13 December 2029",
       "lengthOfStay": "13 December 2029",
       "travel": "Multiple entries",
@@ -190,7 +190,7 @@ window.appData = {
       "passportCountry": "INDIA",
       "stream": "Core Skill",
       "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
-      "dateOfQuotaGrant": "13 December 2026",
+      "dateOfQuotaGrant": "25 May 2026",
       "dateOfRegistration": "26 March 1993",
       "nominatedOccupation": "Supervisor - 621511",
       "postcodeOfProposedEmployment": "6000",
@@ -204,15 +204,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-mohini" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-mohini" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
-        { "date": "13 December 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 December 2026." }
+        { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Skills in Demand (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
-        { "title": "IMMI Grant Notification", "date": "13 December 2026", "url": "MOHINI.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "MOHINI.pdf" },
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -256,15 +256,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-ravikumar" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-ravikumar" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "RAVIKUMAR.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -310,15 +310,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vansh" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vansh" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "VANSH GIRISHKUMAR.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -364,15 +364,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vashwa" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vashwa" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "VISHWA GIRISHKUMAR.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -418,15 +418,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-shaurya" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-shaurya" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "SHAURYA RAVIKUMAR.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
@@ -472,15 +472,15 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-triyanshi" },
-        { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
+        { "type": "Application submitted", "date": "12 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-triyanshi" },
+        { "type": "Application fee paid", "date": "10 June 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
         { "date": "13 July 2026", "subject": "Visa application approved and granted", "body": "We have granted you a Temporary Skill Shortage (subclass 482) visa on 13 July 2026." }
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 July 2026", "url": "TRIYANSHI YOGENDRA.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
