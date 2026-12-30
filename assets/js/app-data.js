@@ -44,7 +44,7 @@ window.appData = {
       ],
       "demoCorrespondence": [
         { "title": "IMMI Grant Notification", "date": "13 December 2026", "url": "Girish.pdf" },
-        { "title": "IMMI Acknowledgement of Application Received", "date": "13 July 2026", "url": "applications.html" }
+        { "title": "IMMI Acknowledgement of Application Received", "date": "10 June 2026", "url": "applications.html" }
       ],
       "demoUpdates": [],
       "demoAttachmentsInfo": {
