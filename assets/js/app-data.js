@@ -22,7 +22,7 @@ window.appData = {
       "passportCountry": "INDIA",
       "stream": "Core Skill",
       "sponsor": "WOOLWORTHS ST GEORGES TERRACE",
-      "dateOfQuotaGrant": "13 December 2026",
+      "dateOfQuotaGrant": "13 July 2026",
       "dateOfRegistration": "26 March 1993",
       "nominatedOccupation": "Supervisor - 621511",
       "postcodeOfProposedEmployment": "6000",
