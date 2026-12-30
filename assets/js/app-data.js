@@ -36,7 +36,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -88,7 +88,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-sushilaben" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-sushilaben" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -146,7 +146,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-trupti" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-trupti" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -204,7 +204,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-mohini" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-mohini" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -256,7 +256,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-ravikumar" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-ravikumar" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -310,7 +310,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-vansh" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vansh" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -364,7 +364,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-vashwa" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-vashwa" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -418,7 +418,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-shaurya" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-shaurya" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
@@ -472,7 +472,7 @@ window.appData = {
       ],
       "importantInformation": "This application has been finalised. Please refer to messages.",
       "demoHistory": [
-        { "type": "Application submitted", "date": "13 July 2026", "action": "View application", "url": "application-details.html?id=granted-482-triyanshi" },
+        { "type": "Application submitted", "date": "13 May 2026", "action": "View application", "url": "application-details.html?id=granted-482-triyanshi" },
         { "type": "Application fee paid", "date": "13 July 2026", "action": "View receipt", "url": "https://online.immi.gov.au/fiview/" }
       ],
       "demoMessages": [
